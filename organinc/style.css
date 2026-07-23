@@ -1,0 +1,576 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.conteiner {
+    width: 1260px;
+    margin: 0 auto;
+}
+
+body {
+    /* background: linear-gradient(to right, #203d4d, #000); */
+}
+
+/* Header */
+.heder {
+    width: 100%;
+    background: #000;
+
+    display: flex;
+    justify-content: center;
+    /* container মাঝে আসবে */
+}
+
+/* Container */
+.heder  .conteiner {
+    height: 30px;
+    /* background: #b51212; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+
+}
+
+/* Left */
+.image {
+
+    padding-left: 10px;
+}
+
+.image img {
+    width: 40px;
+}
+
+/* Middle */
+.apps {
+    padding-left: 10px;
+    color: #fff;
+    font-size: 15px;
+
+}
+
+/* Right */
+.dawnlod {
+    padding-left: 10px;
+
+    color: #fff;
+}
+
+/* Search Box */
+.navbar {
+    width:1260px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    /* padding:0 60px; */
+    border-bottom:1px solid #eee;
+    margin: 0 auto;
+}
+
+.navbar .conteinere {
+      width:1260px;
+    height:90px;
+    background:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 60px;
+    border-bottom:1px solid #eee;
+    margin: 0 auto;
+
+}
+.logo img{
+    width:150px;
+}
+
+.search-box{
+    width:50%;
+    height:52px;
+    border:1px solid #ddd;
+    border-radius:6px;
+    display:flex;
+    overflow:hidden;
+    background:#fff;
+}
+
+.search-box input{
+    flex:1;
+    border:none;
+    outline:none;
+    padding:0 18px;
+    font-size:16px;
+}
+
+.search-box button{
+    width:60px;
+    border:none;
+    background:#fff;
+    cursor:pointer;
+    color:#888;
+    font-size:18px;
+    border-left:1px solid #eee;
+}
+
+.nav-right{
+    display:flex;
+    align-items:center;
+    gap:28px;
+}
+
+.nav-right a{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:#333;
+    text-decoration:none;
+    font-size:15px;
+}
+
+.nav-right i{
+    font-size:20px;
+    color:#555;
+}
+
+.nav-right a:hover{
+    color:#d71920;
+}
+
+.nav-right a:hover i{
+    color:#d71920;
+}
+
+.home {
+
+}
+
+.home .conteiner {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+
+}
+
+.home .conteiner ul {
+display: flex;
+
+
+}
+
+.home .conteiner ul li {
+    list-style: none;
+   text-decoration: none;
+   margin: 10px 15px;
+}
+
+.home .conteiner a {
+    text-decoration: none;
+}
+
+/* banner item */
+anner */
+.banner{
+    width: 1260px;
+    margin: 0 auto;
+    padding: 0;
+    line-height: 0;
+    overflow: hidden;
+  
+}
+
+/* Banner Image */
+.banner img{
+    width: 100%;
+    display: block;
+    margin: 0;
+    padding: 0;
+}
+
+/* Slider */
+.banner .slider{
+    margin: 0;
+    padding: 0;
+}
+
+
+.conteiner {
+    margin: 0 auto;
+}
+
+/* book item  */
+
+.book {
+    width: 1260px;
+    background-color: #F1F2F5;
+    margin: 0 auto;
+    display: flex;
+    margin-top: 0;
+    padding-bottom: 20px;
+    
+}
+
+.book .conteiner {
+    width: calc(90% / 4);
+    background-color: #ffffff;
+  display: block;
+ text-align: center;
+    
+    
+
+}
+
+.book .conteiner h2 {
+   padding-top: 10px;
+   padding-bottom: 10px;
+  font-size: 15px
+
+}
+
+.book .conteiner .book-item {
+/* display: flex; */
+
+}
+
+.book .conteiner .book-item .bb {
+    display: flex;
+    background-color: #F2F2F2;
+ justify-content: center;
+ padding: 9px;
+ padding-bottom: 0;
+ margin: 0 20px;
+}
+
+.book .conteiner .book-item .bb  .book-box {
+  margin: 20px;
+}
+
+.book .conteiner .book-item .bb  .book-box .ama {
+    border: 20px;
+    border-color: #000;
+}
+
+.book .conteiner .book-item .bb  .book-box .text {
+    font-size: 10px;
+}
+.conteiner .alle {
+    font-size: 10px;
+}
+
+
+/* book-twio */
+.book2 {
+    width: 1260px;
+background-color: white;
+margin: 0 auto;
+
+}
+
+.book2 .conteiner {
+    width: 1260px;
+    padding-bottom: 20px;
+    /* background-color:#333; */
+
+
+}
+
+.book2 .conteiner .new-book {
+display: flex;
+justify-content: space-between;
+
+}
+
+.book2 .conteiner .new-book a {
+    margin-right: 50px;
+    text-decoration: none;
+  
+}
+
+.book2 .conteiner .new-book > span {
+padding-left: 50px;
+  margin-top: 10px ;
+  margin-bottom: 10px ;
+}
+
+.book2 .conteiner .book-list {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    margin: 0 auto;
+background-color: #fff;
+   
+}
+
+.book2 .conteiner .book-list .published {
+    width: 145px;
+    background-color: #3333333a;
+    align-items: center;  
+    padding-left: 12px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 5px 5px 0 0 ;
+    
+
+}
+
+.book2 .conteiner .book-list .published > img {
+padding-top: 5px;
+}
+
+.book2 .conteiner .book-list .published h5 {
+    font-size: 9px;
+    color: #000;
+}
+
+.book2 .conteiner .book-list .published  a {
+    text-decoration: none;
+    
+}
+
+.book2 .conteiner .book-list .published > span {
+    display: block;
+    font-size: 8px;
+    opacity: .8;
+}
+
+.box {
+    width: 1260px;
+    height: 200px;
+    background-color: #000;
+}
+
+.sppa {
+    font-size: 15px;
+    color: red;
+}
+.many {
+    font-size: 12px;
+}
+
+
+/* Popular Author */
+
+.author{
+    width: 1260px;
+    background:#fff;
+    padding:30px 0;
+    margin: 0 auto;
+}
+
+.author .conteiner{
+    width:1260px;
+    margin:0 auto;
+}
+
+.author-title{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    padding-left: 50px;
+}
+
+.author-title h3{
+    font-size:15px;
+    color:#000;
+}
+
+.author-title a{
+    text-decoration:none;
+    color:#7b1fa2;
+    font-size:15px;
+    padding-right: 50px;
+}
+
+.author-list{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+
+.author-box{
+    width:140px;
+    border:1px solid #e5e5e5;
+    border-radius:8px;
+    background:#fff;
+    text-align:center;
+    padding:15px 10px;
+    transition:.3s;
+}
+
+.author-box:hover{
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+}
+
+.author-box img{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    object-fit:cover;
+    display:block;
+    margin:0 auto 15px;
+}
+
+.author-box p{
+    font-size:13px;
+    color:#333;
+    line-height:20px;
+}
+
+
+
+.fotter {
+
+}
+
+.fotter .conteiner {
+display: flex;
+justify-content: center;
+gap: 35px;
+background-color: #333333;
+padding: 30px 0;
+}
+
+.conteiner .fotter-item {
+    width: calc( 100% / 5);
+    font-size: 12px;
+    line-height: 18px;
+    /* margin-left: 50px; */
+    
+}
+
+.fotter-item img {
+    padding-bottom: 10px;
+}
+
+.conteiner .fotter-item img fotter-p {
+
+}
+
+.fotter-item .icon {
+    padding: 10px 0;
+    display: flex;
+       gap: 10px;  
+  
+}
+
+.fotter-item .icon > a {
+font-size: 20px;
+}
+
+.fotter-item-1 {
+    line-height: 30px;
+    
+
+
+}
+
+.fotter-item-1 h4 {
+        color: white;
+     
+    }
+.fotter-item-1 ul  {
+ 
+}
+
+.fotter-item-1 ul li {
+     list-style: none;
+}
+
+.fotter-item-1 ul li  a {
+    text-decoration: none;
+   
+    color: rgba(255, 255, 255, 0.366);
+}
+
+.copyright {
+
+}
+
+.copyright .conteiner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px 20px;
+    background-color: black;
+    color: white;
+}
+
+.copyright .conteiner  .bank {
+     line-height: 0;
+
+    
+}
+
+.copyright .conteiner  .bank > img {
+
+
+}
+
+
+
+/* ===============================
+   Tablet (992px)
+================================= */
+
+@media (max-width:992px){
+
+    .conteiner,
+    .navbar,
+    .book,
+    .book2,
+    .author,
+    .box,
+    .banner{
+        width:100%;
+    }
+
+    .navbar .conteinere{
+        width:100%;
+        padding:20px;
+        flex-wrap:wrap;
+        gap:20px;
+        height:auto;
+    }
+
+    .search-box{
+        width:100%;
+    }
+
+    .nav-right{
+        width:100%;
+        justify-content:center;
+    }
+
+    .book{
+        flex-wrap:wrap;
+        gap:20px;
+        justify-content:center;
+    }
+
+    .book .conteiner{
+        width:45%;
+    }
+
+    .book2 .conteiner{
+        width:100%;
+    }
+
+    .book2 .conteiner .book-list{
+        flex-wrap:wrap;
+    }
+
+    .author-list{
+        flex-wrap:wrap;
+    }
+
+    .fotter .conteiner{
+        flex-wrap:wrap;
+    }
+
+    .fotter-item{
+        width:45%;
+    }
+
+}
